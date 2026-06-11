@@ -1,0 +1,18 @@
+/* Privacy Guard — injected stylesheet. Modal styles are in Shadow DOM. */
+/* This file intentionally minimal to avoid interfering with host page styles. */
+
+/* Ensure our Shadow DOM hosts don't affect layout */
+[data-privacy-guard-host] {
+  all: initial;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+/* Modals must capture clicks on the backdrop and buttons */
+[data-privacy-guard-host][data-privacy-guard-modal] {
+  pointer-events: auto;
+}
