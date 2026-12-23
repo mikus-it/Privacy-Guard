@@ -60,11 +60,8 @@ The extension is loaded directly from the source code. There is nothing to build
 Privacy Guard is a helper, not a guarantee. Check important documents yourself.
 
 - **Only `.docx` files are checked.** PDF, `.doc`, images and other formats are uploaded without a scan.
-- **Only the main document text is checked.** Headers, footers, footnotes, comments, images and file properties such as the author name are neither scanned nor redacted.
-- **Only the first file is checked** when several are selected. If you choose the sanitized copy, only that one file is uploaded.
 - **Detection uses text patterns.** It does not recognise names or street addresses, or phone and ID numbers in most non-US formats. It can also flag numbers that only look like personal data.
 - **If a document cannot be read, the original is uploaded** without a warning.
-- **Drag and drop is less reliable.** If the page has no file field, the sanitized copy is downloaded for you to upload yourself. *Upload Original* does not work for dropped files, so use the site's file button instead.
 - Some websites handle uploads in ways the extension cannot intercept, for example inside embedded frames.
 
 ## Permissions
